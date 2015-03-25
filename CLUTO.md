@@ -15,8 +15,8 @@ We have incorporated the vcluster method in our implementation.
 MatrixFile is the name of the file that stores the n objects to be clustered. In vcluster, each one of these objects is considered to be a vector in an m-dimensional space. Similarly, GraphFile, is the name of the file that stores the adjacency matrix of the similarity graph between the n objects to be clustered. The second argument for both programs, NClusters, is the number of clusters that is desired.
 
 **For our use-case :**  
-Converting text-file to a vector-space matrix :
-`perl doc2mat/doc2mat -mystoplist=stopwords.txt -nlskip=1 -skipnumeric SentencesToCluster.txt ClutoInput.mat`
+Converting text-file to a vector-space matrix :  
+`perl doc2mat/doc2mat -mystoplist=stopwords.txt -nlskip=1 -skipnumeric SentencesToCluster.txt ClutoInput.mat`  
 Creating the clusters from the vector-space matrix :  
 `cluto/Linux/vcluster -clmethod=rbr -sim=cos -cstype=best -niter=100 -seed=45 ClutoInput.mat`
 
