@@ -8,5 +8,5 @@ CLUTO provides access to its various clustering and analysis algorithms via the 
 
 We have incorporated the vcluster method in our implementation.
 
-`vcluster [optional parameters] MatrixFile NClusters`
+`vcluster [optional parameters] MatrixFile NClusters`  
 `scluster [optional parameters] GraphFile NClusters`
